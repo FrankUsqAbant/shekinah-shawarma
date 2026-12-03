@@ -1,0 +1,90 @@
+/*
+ * Tokens de Shekináh Shawarma — sistema «brasa oriental» (Figma de Artemisa, 01 Sistema · 18:11).
+ * Primitivos = colección «Primitivos». Semánticos = colección «Superficie» con dos modos:
+ * cada <section> declara data-surface="oscuro" | "claro".
+ */
+:root {
+  /* Primitivos */
+  --negro-950: #0b0909;
+  --negro-900: #141010;
+  --negro-800: #1f1a18;
+  --negro-700: #3a302c;
+  --blanco: #ffffff;
+  --crema-50: #f7f1e9;
+  --crema-100: #efe5d8;
+  --crema-300: #d8c8b4;
+  --carmin-500: #dc0a16; /* logo */
+  --carmin-600: #b30812;
+  --carmin-700: #8c0610;
+  --durazno-300: #f0b795;
+  --durazno-400: #e8a27c; /* acento */
+  --terracota-500: #d9825b;
+  --terracota-700: #9a4526;
+  --gris-400: #b3a79f;
+  --gris-600: #5f534c;
+
+  /* Tipografía */
+  --f-display: 'Bodoni Moda', 'Bodoni 72', 'Didot', Georgia, serif;
+  --f-texto: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Espaciado (colección «Espaciado») */
+  --s-4: 4px; --s-8: 8px; --s-12: 12px; --s-16: 16px; --s-24: 24px; --s-32: 32px;
+  --s-48: 48px; --s-64: 64px; --s-96: 96px; --s-128: 128px;
+
+  /* Radios */
+  --r-0: 0px;
+  --r-2: 2px;
+  --r-pill: 999px;
+
+  /* Retícula: 1440 · márgenes 80 · contenido 1280. Móvil 390 · márgenes 24 */
+  --max: 1280px;
+  --gutter: 24px;
+  --sec-y: 72px;
+
+  /* Alturas fijas */
+  --franja-h: 40px;
+  --cab-h: 68px;
+  --barra-h: 76px;
+
+  /* Efectos (estilos de efecto del Figma) */
+  --sombra-ticket: 0 24px 48px -8px rgb(10 8 8 / 0.18);
+  --sombra-foto: 0 18px 40px -10px rgb(0 0 0 / 0.35);
+
+  /* Movimiento */
+  --t-rapida: 160ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (min-width: 768px) {
+  :root { --gutter: 48px; --sec-y: 104px; }
+}
+@media (min-width: 1100px) {
+  :root { --gutter: 80px; --sec-y: 128px; --franja-h: 36px; --cab-h: 88px; --barra-h: 0px; }
+}
+
+/* Superficie · modo Oscuro */
+[data-surface='oscuro'] {
+  --bg: var(--negro-950);
+  --bg-alt: var(--negro-900);
+  --bg-raise: var(--negro-800);
+  --fg: var(--blanco);
+  --fg-muted: var(--gris-400);
+  --line: var(--negro-700);
+  --brand: var(--carmin-500);
+  --brand-press: var(--carmin-700);
+  --accent: var(--durazno-400);
+  --on-brand: var(--blanco);
+}
+/* Superficie · modo Claro */
+[data-surface='claro'] {
+  --bg: var(--crema-50);
+  --bg-alt: var(--crema-100);
+  --bg-raise: var(--blanco);
+  --fg: var(--negro-950);
+  --fg-muted: var(--gris-600);
+  --line: var(--crema-300);
+  --brand: var(--carmin-600);
+  --brand-press: var(--carmin-700);
+  --accent: var(--terracota-700);
+  --on-brand: var(--blanco);
+}
