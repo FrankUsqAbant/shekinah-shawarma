@@ -26,7 +26,7 @@ export function Pie() {
                 <li>
                   <a href={waLink()} {...externo}>WhatsApp {NEGOCIO.telefono}</a>
                 </li>
-                <li>Horario por confirmar</li>
+                <li>Horario: consulta por WhatsApp</li>
               </ul>
             </div>
             <div>
@@ -41,8 +41,7 @@ export function Pie() {
         </div>
         <div className="pie__legal t-cuerpo-s">
           <p>
-            © 2026 Shekináh Shawarma · {NEGOCIO.legalEjemplo.razon} · RUC {NEGOCIO.legalEjemplo.ruc}{' '}
-            <span className="pie__ejemplo t-etq-s" title="Razón social y RUC ficticios de demostración, no son los datos del negocio">datos de ejemplo</span>
+            © 2026 Shekináh Shawarma · El real shawarma de Cajamarca
           </p>
           <p>
             Fotos: negocio y Google Maps ·{' '}

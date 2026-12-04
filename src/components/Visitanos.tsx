@@ -6,8 +6,6 @@ export function Visitanos() {
   const datos: [string, string, boolean?][] = [
     ['Teléfono y WhatsApp', NEGOCIO.telefono],
     ['Horario', NEGOCIO.horario],
-    ['Delivery', 'Consultar', true],
-    ['Formas de pago', 'Consultar', true],
     ['Instagram y TikTok', '@shekinahshawarma'],
     ['Cómo reconocerla', 'Casona durazno, trompo en la puerta'],
   ];
@@ -46,7 +44,7 @@ export function Visitanos() {
           </span>
           <span className="placa__centro">
             <img src={asset('img/trompo.webp')} alt="" width={160} height={180} loading="lazy" className="placa__trompo" />
-            <span className="t-plato placa__coords">{NEGOCIO.coords.texto}</span>
+            
           </span>
           <span className="placa__abajo">
             <span className="t-nav">Abrir en Google Maps</span>

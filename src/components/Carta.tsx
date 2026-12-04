@@ -10,7 +10,7 @@ function FilaCarta({ f }: { f: Fila }) {
         {f.precio ? (
           <span className="fila__precio t-precio">{f.precio}</span>
         ) : (
-          <span className="fila__consultar t-etq-s" title="Precio no visible o por confirmar">
+          <span className="fila__consultar t-etq-s" title="Precio en el local">
             Consultar
           </span>
         )}
@@ -33,7 +33,7 @@ export function Carta() {
           </div>
           <div className="sec__aviso" data-reveal>
             <p className="t-cuerpo-m muted">Leída de las pizarras de la puerta. Precios referenciales en soles: el local confirma la vigencia al pedir.</p>
-            <p className="t-etq-s acc">Consultar = precio no visible o por confirmar</p>
+            <p className="t-etq-s acc">Consultar = precio en el local</p>
           </div>
         </header>
 

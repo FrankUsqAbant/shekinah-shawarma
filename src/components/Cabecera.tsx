@@ -76,7 +76,7 @@ export function Cabecera() {
         <p className="t-cuerpo-s menu__pie">
           {NEGOCIO.direccion} · {NEGOCIO.barrio}
           <br />
-          WhatsApp {NEGOCIO.telefono} · Horario por confirmar
+          WhatsApp {NEGOCIO.telefono} · Horario: consulta por WhatsApp
         </p>
       </div>
     </header>

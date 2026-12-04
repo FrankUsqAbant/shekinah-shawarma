@@ -15,7 +15,7 @@ export const NEGOCIO = {
   instagram: 'https://www.instagram.com/shekinahshawarma/',
   tiktok: 'https://www.tiktok.com/@shekinahshawarma',
   facebook: 'https://www.facebook.com/100342759476385',
-  horario: 'Por confirmar',
+  horario: 'Consulta por WhatsApp',
   // Pie: datos legales FICTICIOS de demostración (indicación de Frank). No son los del negocio.
   legalEjemplo: { razon: 'Brasa Oriental Servicios S.A.C.', ruc: '20000000001' },
   demoUrl: 'https://frank-abanto.pages.dev/',
