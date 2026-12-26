@@ -10,10 +10,12 @@ import { Visitanos } from './components/Visitanos';
 import { Pie } from './components/Pie';
 import { BarraMovil, HojaWhatsApp } from './components/BarraMovil';
 import { PedidoProvider } from './lib/pedido';
+import { abrirEnlace } from './lib/enlace';
 import { initMotion } from './lib/motion';
 
 export default function App() {
   useEffect(() => initMotion(), []);
+  useEffect(() => abrirEnlace(), []);
   return (
     <PedidoProvider>
       <a className="saltar" href="#carta">Saltar a la carta</a>

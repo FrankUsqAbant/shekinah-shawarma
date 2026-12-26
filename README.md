@@ -1,13 +1,16 @@
+<!-- Foto quieta para la revista y las tarjetas del perfil: <img src="https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/docs/preview.webp"> -->
+
+<p align="center"><a href="https://frankusqabant.github.io/shekinah-shawarma/">
+  <picture>
+    <source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/docs/readme/portada-movil.svg">
+    <source media="(min-width: 1300px)" srcset="https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/docs/readme/portada.svg" width="838" height="524">
+    <img src="https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/docs/readme/portada.svg" width="100%" alt="La web de Shekináh en uso: se elige la carne, el ají y los extras, y el mensaje del pedido se escribe solo. Toca para abrirla.">
+  </picture>
+</a></p>
+
 <p align="center">
-  <a href="https://frankusqabant.github.io/shekinah-shawarma/">
-    <img src="assets/readme/hero.webp" alt="Hero de Shekináh Shawarma: tres shawarmas en el papel de la marca (res, pollo y vegetales). Foto de referencia, vía Google Maps." width="100%">
-  </a>
+  <a href="https://frankusqabant.github.io/shekinah-shawarma/#armador"><img src="https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/docs/readme/b-armar.svg" height="42" alt="Armar un shawarma"></a>&nbsp;
+  <a href="https://github.com/FrankUsqAbant/shekinah-shawarma/blob/main/docs/DETALLES.md"><img src="https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/docs/readme/b-detalles.svg" height="42" alt="Cómo está hecha"></a>
 </p>
 
-# Shekináh Shawarma
-
-El real shawarma de Cajamarca.
-Demo de acceso libre: cualquiera puede verla en la página pública.
-Demo de diseño por [abanto.dev](https://frank-abanto.pages.dev/) · no es el sitio oficial del negocio.
-La foto del hero es una referencia (vía Google Maps) pendiente de permiso del negocio.
-Código bajo licencia MIT (ver LICENSE); las fotos y la marca pertenecen al negocio.
+<p align="center"><sub>Muestra de diseño: no&nbsp;es&nbsp;el&nbsp;sitio&nbsp;oficial.<br>Hecha por <a href="https://frank-abanto.pages.dev/">Frank Abanto</a></sub></p>
